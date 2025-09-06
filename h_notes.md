@@ -1,5 +1,7 @@
 # Linux/Bash Notes
+
 ## Intro
+
 ### Ways to Get Help
 - tldr
     - quick and common usage of command
@@ -7,6 +9,7 @@
     - linux manual
 - `--help`
     - adding this to nearly any command will
+
 ### Directory Navigation
 - cd
     - Change Directory
@@ -17,6 +20,7 @@
 - pwd
     - Print Working Directory
     - prints the current directory
+
 ### File Managment
 - touch
     - create a file with the given name in the current or specified directory
@@ -35,11 +39,13 @@
 - head
 - tail
 - micro
+
 ### Environment Managment
 - source
 - alias
 - env
 - export
+
 ### Command Operators
 - ;
     - performs two commands sequentially
