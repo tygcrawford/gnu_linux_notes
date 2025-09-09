@@ -60,6 +60,7 @@
     - performs two commands sequentially
     - passes the input of the first command into the second command
 - &
+    - performs two commands in background
 - >>
 - <<
 - >
